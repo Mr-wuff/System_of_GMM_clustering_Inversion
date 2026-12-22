@@ -1,0 +1,26 @@
+{
+  "reference": "NOAA/PMEL OceanSITES PIRATA/RAMA hourly",
+  "date": "2026-12-22",
+  "source_catalogs": [
+    "https://dods.ndbc.noaa.gov/thredds/catalog/oceansites/long_timeseries/PIRATA/catalog.xml",
+    "https://dods.ndbc.noaa.gov/thredds/catalog/oceansites/long_timeseries/RAMA/catalog.xml"
+  ],
+  "tao_exclusion_advisory": "https://www.weather.gov/source/datamgmt/DM092611.txt",
+  "decode_function_sha256": "a52df4f2185d6a34e79a72696b0502dd5f9531521f74b2b07170b58008f96ad7",
+  "rows_with_boundary_buffer": 35416,
+  "rows_2025": 35398,
+  "stations_2025": 11,
+  "dates_2025": 350,
+  "rows_5_15": 28877,
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "2.2.3",
+    "netCDF4": "1.7.6",
+    "pycoare": "0.4.3",
+    "pyarrow": "27.0.0"
+  },
+  "sha256": {
+    "pirata_rama_2025_u10n.parquet": "e1ddb77de76cf2def4b45c709f8262a308d2bee81ea515ec5171961e7ab899e1",
+    "source_inventory.csv": "e3f0d428703268e9bbaa081703a89de1d11b62b51f078382fc3bf2daa0cf4302"
+  }
+}
